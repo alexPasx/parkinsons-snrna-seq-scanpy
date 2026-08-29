@@ -1,0 +1,3 @@
+stage,n_nuclei,n_genes,median_genes_per_nucleus,median_counts_per_nucleus,median_pct_mt
+before_filtering,11760,33538,971.0,1853.0,10.325647354125977
+after_filtering,10338,23092,1076.0,2086.5,8.772375106811523
